@@ -1,22 +1,28 @@
-## Presentations for COMM1280 Final Data Project
+Presentations for our AI Race Group Project
+Initial Presentation: Initial Project Presentation.pdf
 
-* This folder should contain the subfolders and files for your project presentation.
+Presented in recitation on November 20, 2026 (3 slides, 3 to 5 minutes).
 
-### Initial Presentation
+Research question and hypotheses
+Question: How have US and Chinese shares of notable AI models changed since 2015?
+H1: China's share of notable models has risen sharply.
+H2: The US still trains the largest models.
+H3: Chinese labs release more open-weight models.
+Data and dimensions
+Epoch AI Notable AI Models (777 models from 353 organizations, 2015 to 2025)
+Dimensions: TIME, LOCATION (country), ORGANIZATION, MODEL (compute, domain, open vs closed)
+Planned analyses and initial findings
+China's share rose from 4% to 32% (2019 to 2025)
+The top US training run in 2025 used about 30x China's compute
+About two thirds of Chinese models since 2023 are open-weight vs about a third of US models
+Next steps: the effect of the 2022 chip export controls, and robotics
 
-* The presentation should have 3-5 slides that cover:
-  1. What is your research question and hypothesis?
-  2. What data are you using, how did you collect it and what are its dimensions?
-  3. What are your planned analyses and/or any initial findings.
+Feedback received: add instructor and classmate feedback here.
 
-### Final Presentation
+Since the initial presentation
 
-* The presentation should have 5-8 slides that cover:
-  1. What is your research question and hypothesis?
-  2. What data did you use, how did you acquire and clean it and what are its dimensions?
-  3. What analyses did you carry out?
-  4. What are your key findings so far?
-  5. Next steps before final submission.
+We broadened the project from model counts alone to a four-part scorecard (models, compute, ecosystem, deployment), added the Stanford AI Index Report 2026 as a second data source, and analyzed the export controls and robotics questions raised in the initial "next steps".
 
+Final Presentation
 
-* Update this README file to describe the presentations.
+To be added: Final Project Presentation.pdf
