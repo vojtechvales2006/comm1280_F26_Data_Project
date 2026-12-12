@@ -1,0 +1,67 @@
+theme,metric,country,year,value,unit,pdf_page,figure,note
+Models,Notable AI models released,United States,2025,59,models,17,1.1.1,Epoch AI curated list; a model counts for a country if any author is based there
+Models,Notable AI models released,China,2025,35,models,17,1.1.1,
+Models,Notable AI models released,South Korea,2025,8,models,17,1.1.1,
+Models,"AI models released, broad dataset (cumulative 2018-25)",United States,2025,1618,models,336,8.3.4,"Broader Epoch dataset, not just notable models"
+Models,"AI models released, broad dataset (cumulative 2018-25)",China,2025,849,models,336,8.3.4,
+Models,"AI models released, broad dataset (cumulative 2018-25)",China,2022,151,models,336,8.3.4,More than quintupled 2022 to 2025
+Models,Top model Arena score,United States,2025,1405,Arena Elo,77,2.1.3,"Feb 2025, o1-2024-12-17"
+Models,Top model Arena score,China,2025,1400,Arena Elo,77,2.1.3,"Feb 2025, DeepSeek-R1"
+Models,Top model Arena score,United States,2026,1503,Arena Elo,77,2.1.3,"Mar 2026, Claude Opus 4.6"
+Models,Top model Arena score,China,2026,1464,Arena Elo,77,2.1.3,"Mar 2026, Dola-Seed-2.0 Preview"
+Models,"US lead over China, top Arena model",US minus China,2025,0.4,% gap,77,2.1.3,"Feb 2025, 5 points"
+Models,"US lead over China, top Arena model",US minus China,2026,2.7,% gap,77,2.1.3,"Mar 2026, 39 points"
+Models,"Closed vs open-weight gap, top Arena models",Closed minus open,2023,15.2,% gap,76,2.1.2,"May 2023, GPT-4 vs Vicuna-13B, 174 points"
+Models,"Closed vs open-weight gap, top Arena models",Closed minus open,2024,0.5,% gap,76,2.1.2,"Aug 2024, 7 points"
+Models,"Closed vs open-weight gap, top Arena models",Closed minus open,2026,3.4,% gap,76,2.1.2,"Mar 2026, Claude Opus 4.6 (US, 1503) vs GLM-5 (China, 1454): top open model is Chinese"
+Investment,Private AI investment,United States,2025,285.9,USD billions,182,4.2.8,23.1x China
+Investment,Private AI investment,China,2025,12.4,USD billions,182,4.2.8,"Excludes government guidance funds, so understates China"
+Investment,Private AI investment,United Kingdom,2025,5.9,USD billions,182,4.2.8,
+Investment,Private AI investment growth vs 2024,United States,2025,160.2,% change,182,4.2.11,
+Investment,Private AI investment growth vs 2024,China,2025,32.2,% change,182,4.2.11,
+Investment,Private generative AI investment,United States,2025,163.6,USD billions,183,4.2.10,
+Investment,Private generative AI investment,China,2025,1.5,USD billions,183,4.2.10,
+Investment,Cumulative private AI investment 2013-25,United States,2025,757.3,USD billions,184,4.2.12,
+Investment,Cumulative private AI investment 2013-25,China,2025,131.8,USD billions,184,4.2.12,
+Investment,Newly funded AI companies,United States,2025,1953,companies,182,4.2.9,
+Investment,Newly funded AI companies,China,2025,161,companies,182,4.2.9,
+Investment,"Newly funded AI companies, 2013-25 total",United States,2025,8909,companies,185,4.2.13,
+Investment,"Newly funded AI companies, 2013-25 total",China,2025,1766,companies,185,4.2.13,
+Investment,"Government guidance funds into AI firms, 2000-23",China,2023,184,USD billions,173,,Estimate; state funding not in private totals
+Investment,State VC fund for AI and frontier tech (announced),China,2025,138,USD billions,175,,"Announced March 6, 2025"
+Infrastructure,Data centers,United States,2025,5427,facilities,33,1.3.2,More than 10x any other country
+Infrastructure,Data centers,China,2025,449,facilities,33,1.3.2,
+Infrastructure,Public or public-private AI supercomputers (cumulative),China,2025,85,clusters,333,8.3.1,
+Infrastructure,Public or public-private AI supercomputers (cumulative),North America,2025,41,clusters,333,8.3.1,"Region, not US alone"
+Research,Share of AI publications (CS),China,2024,17.76,% of world,52,1.6.6,
+Research,Share of AI publications (CS),United States,2024,7.29,% of world,52,1.6.6,39% of publications have unknown country
+Research,Share of AI citations,China,2024,20.6,% of world,51,1.6.7,
+Research,Share of AI citations,United States,2024,12.6,% of world,51,1.6.7,
+Research,Papers in top 100 most-cited AI papers,United States,2021,64,papers,54,1.6.10,
+Research,Papers in top 100 most-cited AI papers,United States,2024,46,papers,54,1.6.10,
+Research,Papers in top 100 most-cited AI papers,China,2021,33,papers,54,1.6.10,
+Research,Papers in top 100 most-cited AI papers,China,2023,34,papers,54,1.6.10,
+Research,Papers in top 100 most-cited AI papers,China,2024,41,papers,54,1.6.10,
+Research,Responsible AI papers at major conferences,United States,2024,788,papers,149,3.4.5,
+Research,Responsible AI papers at major conferences,China,2024,322,papers,149,3.4.5,
+Research,Responsible AI papers at major conferences,United States,2025,394,papers,149,3.4.4,
+Research,Responsible AI papers at major conferences,China,2025,812,papers,149,3.4.4,
+Patents,Share of granted AI patents,China,2024,74.24,% of world,58,1.7.2,
+Patents,Share of granted AI patents,United States,2024,12.06,% of world,58,1.7.2,US peaked at 42.8% in 2015
+Patents,Share of granted AI patents,United States,2015,42.8,% of world,57,1.7.2,US peak
+Patents,Granted AI patents,China,2024,97.99,thousands,58,1.7.3,
+Patents,Granted AI patents,United States,2024,15.92,thousands,58,1.7.3,
+Patents,AI patents never cited,United States,2024,19,% of patents,60,1.7.6,32% to 44% in other areas; US patents are higher impact
+Open source,Share of GitHub AI projects (10+ stars),United States,2025,31.71,% of total,44,1.5.3,
+Open source,Share of GitHub AI projects (10+ stars),China,2025,11.01,% of total,44,1.5.3,China uses self-reported location
+Open source,Cumulative GitHub stars on AI projects,United States,2025,30.02,millions,45,1.5.5,
+Open source,Cumulative GitHub stars on AI projects,China,2025,9.0,millions,45,1.5.5,
+Robotics,Industrial robots installed,China,2024,295000,robots,229,4.5.4,"6x Japan, 8.6x US"
+Robotics,Industrial robots installed,Japan,2024,44500,robots,229,4.5.4,
+Robotics,Industrial robots installed,United States,2024,34200,robots,229,4.5.4,
+Robotics,Share of global industrial robot installs,China,2013,20.8,% of world,229,4.5.5,
+Robotics,Share of global industrial robot installs,China,2024,54.4,% of world,229,4.5.5,More than rest of world combined
+Robotics,Fully driverless robotaxi rides (Baidu Apollo Go),China,2025,11,millions of rides,121,2.7.7,+175% year over year
+Public opinion,Trust to regulate AI effectively (25-country median),European Union,2025,53,% of respondents,381,9.3.2,Pew survey
+Public opinion,Trust to regulate AI effectively (25-country median),United States,2025,37,% of respondents,381,9.3.2,
+Public opinion,Trust to regulate AI effectively (25-country median),China,2025,27,% of respondents,381,9.3.2,
