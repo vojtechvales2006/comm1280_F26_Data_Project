@@ -1,13 +1,16 @@
-## Blog post an of your data story and creative output for COMM1280 Final Data Project
+## Blog Post and Creative Output
 
-* This folder should contain the files that contain the outputs of all your data analysis. 
+### 1. Blog Post: [`blog.md`](blog.md)
+*"Who's Winning the AI Race? It Depends Where You Look"*
 
-1. You should create an engaging data blog that stands alone (i.e. it doesn't require the reader to look over all your analysis notebooks).
-2. Your creative output that presents you data story/findings in an engaging way. This could be a video, poster, web application, data dashboard, board game, song, etc, etc.
+A long-form, general-audience version of our findings. It walks through five parts, each with a chart:
+1. China's rising share of the world's notable AI models
+2. China's open-weight strategy
+3. The US lead in frontier compute, and the timing of the 2022 export controls
+4. US money vs Chinese research volume and patents
+5. China's dominance in industrial robots
 
-* Update this README file to describe the content.
+It ends with the scorecard and our answer to the research question. Charts load from `../data_analysis/figures/`.
 
-
-
-
-
+### 2. Creative Output
+*To be added.*
