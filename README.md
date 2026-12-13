@@ -42,7 +42,7 @@ Full hypotheses are in [`research_questions_and_hypotheses.ipynb`](research_ques
 |---|---|
 | [`data/`](data/) | Raw and cleaned datasets, with a data dictionary |
 | [`data_analysis/`](data_analysis/) | Numbered Jupyter notebooks for cleaning, analysis and charts, run in order 01 to 05 |
-| [`data_story_outputs/`](data_story_outputs/) | Blog post presenting our findings for a general audience |
+| [`data_story/`](data_story/) | Blog post presenting our findings for a general audience |
 | [`presentations/`](presentations/) | Initial and final presentation slides |
 | [`project_plan.ipynb`](project_plan.ipynb) | Who did what, and our timeline |
 | [`research_questions_and_hypotheses.ipynb`](research_questions_and_hypotheses.ipynb) | Research questions and hypotheses |
