@@ -25,6 +25,37 @@
 | `figure` | AI Index figure number |
 | `note` | Context or caveats |
 
+#### `macropolo_ai_talent.csv`
+* **Source:** [MacroPolo, Global AI Talent Tracker 2.0](https://macropolo.org/interactive/digital-projects/the-global-ai-talent-tracker/).
+* **Coverage:** United States and China, 2019 and 2022.
+* **Variables:** Shares of sampled top-tier AI researchers by undergraduate education and institutional affiliation.
+* Selected percentages manually extracted from published charts.
+* The dataset samples NeurIPS researchers rather than the entire AI workforce.
+
+#### `ifr_robot_installations.csv`
+* **Source:** [International Federation of Robotics](https://ifr.org/), World Robotics reports 2023–2025.
+* **Coverage:** United States and China, 2022–2024.
+* **Variables:** Annual industrial robot installations in thousands and calculated China/US ratios.
+
+#### `ifr_robot_density.csv`
+* **Source:** International Federation of Robotics, revised manufacturing employment statistics.
+* **Coverage:** United States and China, 2024.
+* **Unit:** Operational industrial robots per 10,000 manufacturing employees.
+* Uses revised employment figures, which limit comparability with earlier density estimates.
+
+#### `robotaxi_rides.csv`
+* **Sources:** Stanford AI Index Report 2026 and Waymo's official 2024 and 2025 annual reviews.
+* **Coverage:** Waymo and Apollo Go, 2024–2025.
+* **Unit:** Annual autonomous rides in millions.
+* Values are rounded; Apollo Go's 2025 figure is estimated.
+
+#### Additional Stanford AI Index data
+* Supplementary observations are recorded directly in `04_ecosystem.ipynb`.
+* Figure 1.6.11, p. 54: highly cited AI papers.
+* Figure 1.7.2, p. 57: historical AI patent shares.
+* Figure 1.7.5, p. 59: AI patent forward citations.
+* Historical patent shares include approximate readings from published charts.
+
 ### `clean/`
 #### `models_clean.csv` (created by `data_analysis/01_data_cleaning.ipynb`)
 The Epoch data with derived columns:
