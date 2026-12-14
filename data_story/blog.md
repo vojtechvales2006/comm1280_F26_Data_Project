@@ -44,12 +44,39 @@ Outside of models, the same split repeats. Using figures from the Stanford AI In
 The US attracted **$285.9 billion** in private AI investment in 2025, **23 times** China's $12.4 billion (though China's state funds, an estimated $184 billion since 2000, are not counted). The US also has 12 times as many data centers and 12 times as many newly funded AI startups.
 
 China, meanwhile, publishes more than twice the US share of AI research, earns more of the world's AI citations, and holds **74%** of newly granted AI patents worldwide, against 12% for the US.
+However, China is also closing the gap in research influence. In 2021, the US led China by 31 papers among the world's 100 most-cited AI papers. By 2024, that lead had narrowed to just five.
+
+![Research influence](../data_analysis/figures/04_research_impact.png)
+
+Patent statistics tell a more complicated story. Although China dominates patent grants, the US accounts for approximately 52% of forward citations to AI patents granted between 2010 and 2024, compared with China's 30%. Producing more patents does not necessarily mean producing more influential inventions.
+
+![Patent trends](../data_analysis/figures/04_patent_trends.png)
+
+![Patent citations](../data_analysis/figures/04_patent_citations.png)
+
+Human capital reveals another narrowing gap. According to MacroPolo, China's share of sampled top-tier AI researchers by undergraduate education increased from 29% in 2019 to 47% in 2022. Meanwhile, the US lead in institutional affiliation narrowed from 48 to 14 percentage points.
+
+![AI talent](../data_analysis/figures/04_ai_talent.png)
+
+China is increasingly competitive not only in research output, but also in developing the human capital behind that research.
 
 ## 5. China builds the robots
 
 ![Robots](../data_analysis/figures/05_robots.png)
 
 The physical side of AI is not close. China installed **295,000** industrial robots in 2024, **8.6 times** the US and more than the rest of the world combined. Its share of global installations has grown from 21% in 2013 to 54%.
+
+Yet the picture changes when we account for the size of each country's manufacturing workforce. Using revised IFR employment data for 2024, the US had 307 operational industrial robots per 10,000 manufacturing employees, compared with China's 166.
+
+![Robot density](../data_analysis/figures/04_robot_density.png)
+
+China dominates in the absolute scale of new installations, while the US leads in robot density.
+
+Autonomous ride-hailing provides another perspective. In 2025, Waymo recorded approximately 15 million rides, compared with an estimated 11 million for Baidu's Apollo Go.
+
+![Robotaxi deployment](../data_analysis/figures/04_robotaxis.png)
+
+Both companies are expanding rapidly, but their performance illustrates why leadership in industrial automation does not necessarily translate into leadership across every application of AI.
 
 ## The scorecard
 
@@ -68,5 +95,9 @@ So is China catching up? On resources, no, and export controls may be widening t
 - **Stanford HAI, AI Index Report 2026.** Every figure we used is listed with its page and figure number in `data/raw/ai_index_2026_us_china.csv`.
 - **Hugging Face, State of Open Source AI (Spring 2026)** and MIT Technology Review (Feb 2026), for open-model download and derivative figures.
 - **Limitations:** "notable" is Epoch's judgment and may undercount Chinese models with little English coverage; many recent models no longer disclose training compute; private investment totals exclude Chinese state funding.
+- **[MacroPolo Global AI Talent Tracker 2.0](https://macropolo.org/interactive/digital-projects/the-global-ai-talent-tracker/)**, for AI researcher education and institutional affiliation in 2019 and 2022.
+- **[International Federation of Robotics](https://ifr.org/)**, World Robotics reports and revised 2024 robot density statistics.
+- **[Waymo](https://waymo.com/blog/)**, 2024 and 2025 annual reviews, for autonomous ride-hailing volumes.
+- **Additional limitations:** Historical patent shares include approximations from published charts. The talent dataset samples NeurIPS researchers rather than the entire AI workforce. Robotaxi comparisons represent individual companies rather than national industries.
 
 All code is in the `data_analysis/` folder.
