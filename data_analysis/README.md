@@ -30,10 +30,25 @@ This folder contains the Jupyter notebooks used to clean, analyze and visualize 
   - `figures/03_chinese_hardware.png`
 
 ### `04_ecosystem.ipynb` (Nico)
-- **RQ3 / H4:** private investment, new AI companies, data centers, publications, citations and patents
-- Industrial robot installations and China's share of global installs
-- Key outputs: `figures/04_ecosystem.png`, `figures/05_robots.png`
 
+- RQ3 / H4: private investment, new AI companies, data centers, publications, citations and patents
+- Industrial robot installations and China's share of global installs
+- Historical comparison of highly cited AI research, 2021–2024
+- AI talent development and institutional affiliation using MacroPolo data
+- Historical AI patent trends and forward citation analysis
+- Industrial robot installation trends, 2022–2024
+- Comparison of absolute robot installations and robot density
+- Autonomous ride-hailing deployment: Waymo vs. Apollo Go
+- Discussion of findings, measurement differences and methodological limitations
+- Key outputs:
+  - `figures/04_ecosystem.png`
+  - `figures/05_robots.png`
+  - `figures/04_research_impact.png`
+  - `figures/04_ai_talent.png`
+  - `figures/04_patent_trends.png`
+  - `figures/04_patent_citations.png`
+  - `figures/04_robot_density.png`
+  - `figures/04_robotaxis.png`
 ### `05_scorecard.ipynb` (all)
 - Combines the results of notebooks 02 to 04 into 13 US vs China ratios
 - Key outputs: `figures/06_scorecard.png`, `data/clean/us_china_scorecard.csv`
