@@ -17,11 +17,17 @@ This folder contains the Jupyter notebooks used to clean, analyze and visualize 
 - Key outputs: `figures/01_model_share.png`, `figures/02_open_weights.png`
 
 ### `03_compute_and_export_controls.ipynb` (Vojtech)
-- **RQ2 / H2:** largest training run per year for each country (log scale)
-- **RQ4:** growth in frontier compute from 2021 to 2025, before vs after the October 2022 export controls
-- Chips used by Chinese labs before and after the controls
-- Most expensive training runs in each country
-- Key output: `figures/03_frontier_compute.png`
+- **RQ2 / H2:** Largest annual training runs and maximum versus median training compute in the US and China
+- **RQ4:** Comparison of frontier compute growth from 2021 to 2025 and the potential impact of the October 2022 export controls
+- Analysis of missing training compute data by country and year
+- Analysis of Chinese hardware usage, including NVIDIA and Huawei chips
+- Comparison of estimated training compute costs
+- Discussion of findings, selection bias and methodological limitations
+- Key outputs:
+  - `figures/03_frontier_compute.png`
+  - `figures/03_maximum_vs_median.png`
+  - `figures/03_compute_coverage.png`
+  - `figures/03_chinese_hardware.png`
 
 ### `04_ecosystem.ipynb` (Nico)
 - **RQ3 / H4:** private investment, new AI companies, data centers, publications, citations and patents
