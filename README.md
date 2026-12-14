@@ -21,13 +21,25 @@ Full hypotheses are in [`research_questions_and_hypotheses.ipynb`](research_ques
 |---|---|
 | China's share of notable AI models rose from **4% (2019) to 32% (2025)**; the US fell from 78% to 56% | Epoch AI, notebook 02 |
 | **63%** of China's notable models since 2023 are open-weight, vs **32%** of US models | Epoch AI, notebook 02 |
-| The largest US training run in 2025 used **~33x** China's compute; the costliest US model cost **~57x** China's costliest | Epoch AI, notebook 03 |
-| After the Oct 2022 export controls, US frontier compute grew **~245x** (2021 to 2025) vs **~15x** for China | Epoch AI, notebook 03 |
+| The largest observed US training run in 2025 used **~33x** China's compute; the highest estimated training compute cost was **~57x** China's highest | Epoch AI, notebook 03 |
+| Median US training compute was only **18% higher** than China's in 2025 among models with available compute data | Epoch AI, notebook 03 |
+| Between 2021 and 2025, maximum observed frontier compute increased **~244x** in the US vs **~15x** in China. This does not establish a causal effect of export controls | Epoch AI, notebook 03 |
+| Three Chinese models were identified as using Huawei chips in 2023–2026, suggesting the emergence of domestic hardware alternatives | Epoch AI, notebook 03 |
+| In 2025, training compute data was available for only **22.4%** of US models compared with **63.6%** of Chinese models, creating potential selection bias | Epoch AI, notebook 03 |
 | The US leads on private investment (**23x**), data centers (**12x**) and new AI startups (**12x**) | AI Index 2026, notebook 04 |
 | China leads on AI patents (**74% vs 12%** of the world), publications (**2.4x**) and industrial robots (**8.6x**) | AI Index 2026, notebook 04 |
 | The best US and Chinese models are within **2.7%** of each other on the Arena leaderboard (Mar 2026) | AI Index 2026, notebook 05 |
 
-**Bottom line:** the US leads on everything that costs money; China leads on volume and openness; on model quality the race is nearly tied.
+**Bottom line:** The US maintains a substantial advantage in investment, infrastructure and frontier compute, while China leads in several measures of research volume and openness. The median compute gap is considerably smaller than the frontier gap, although missing data limits our conclusions.
+
+### Additional Compute and Hardware Analysis
+
+![Maximum versus median compute](data_analysis/figures/03_maximum_vs_median.png)
+
+Additional visualizations:
+- [Availability of AI training compute data](data_analysis/figures/03_compute_coverage.png)
+- [Hardware used by Chinese AI models](data_analysis/figures/03_chinese_hardware.png)
+- [Full compute and export controls analysis](data_analysis/03_compute_and_export_controls.ipynb)
 
 ### Datasets
 * **Epoch AI, Notable AI Models** ([epoch.ai/data](https://epoch.ai/data))
